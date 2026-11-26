@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://cwnwhsavpdvbi"]
+
+[ext_resource type="FontFile" uid="uid://cctis74qaf21d" path="res://assets/ASSET_PACK_05/font.ttf" id="1_11y2r"]
+[ext_resource type="Script" uid="uid://bt63jstirjc8s" path="res://scripts/menu.gd" id="1_o0tnf"]
+[ext_resource type="StyleBox" uid="uid://c8cnvuwncowx5" path="res://Styles/new_style_box_texture.tres" id="2_o0tnf"]
+[ext_resource type="StyleBox" uid="uid://vyrxoqumx5sr" path="res://Styles/new_style_box_texture2.tres" id="3_jmdev"]
+
+[node name="Menu" type="Control" unique_id=1723849153]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o0tnf")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=449381419]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.40784314, 0.49411765, 0.61960787, 1)
+
+[node name="Label" type="Label" parent="." unique_id=950267123]
+layout_mode = 0
+offset_left = 167.0
+offset_top = 35.0
+offset_right = 231.0
+offset_bottom = 71.0
+scale = Vector2(2.7287493, 2.7287493)
+theme_override_fonts/font = ExtResource("1_11y2r")
+text = "Cubies 3D"
+
+[node name="ButtonStart" type="Button" parent="." unique_id=1327526399]
+layout_mode = 0
+offset_left = 171.0
+offset_top = 130.0
+offset_right = 209.0
+offset_bottom = 166.0
+scale = Vector2(4.3106403, 1.5538086)
+theme_override_fonts/font = ExtResource("1_11y2r")
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = ExtResource("2_o0tnf")
+theme_override_styles/pressed = ExtResource("3_jmdev")
+theme_override_styles/hover = ExtResource("3_jmdev")
+theme_override_styles/focus = ExtResource("3_jmdev")
+
+[node name="Label" type="Label" parent="ButtonStart" unique_id=1025096726]
+layout_mode = 0
+offset_left = 7.6554756
+offset_right = 47.655476
+offset_bottom = 36.0
+scale = Vector2(0.6185138, 1.0774109)
+theme_override_fonts/font = ExtResource("1_11y2r")
+text = "Start"
+
+[node name="ButtonExit" type="Button" parent="." unique_id=2114441656]
+layout_mode = 0
+offset_left = 169.99998
+offset_top = 195.0
+offset_right = 177.99998
+offset_bottom = 203.0
+scale = Vector2(20.580185, 6.962476)
+theme_override_styles/normal = ExtResource("2_o0tnf")
+theme_override_styles/pressed = ExtResource("3_jmdev")
+theme_override_styles/hover = ExtResource("3_jmdev")
+theme_override_styles/focus = ExtResource("3_jmdev")
+
+[node name="Label" type="Label" parent="ButtonExit" unique_id=1579085802]
+layout_mode = 0
+offset_left = 2.4781127
+offset_right = 42.47811
+offset_bottom = 36.0
+scale = Vector2(0.14388932, 0.26449755)
+theme_override_fonts/font = ExtResource("1_11y2r")
+text = "Exit"
+
+[node name="ButtonRes" type="Button" parent="." unique_id=1668693445]
+layout_mode = 0
+offset_left = 372.0
+offset_top = 194.99998
+offset_right = 380.0
+offset_bottom = 202.99998
+scale = Vector2(11.360964, 7.0032525)
+theme_override_styles/normal = ExtResource("2_o0tnf")
+theme_override_styles/pressed = ExtResource("3_jmdev")
+theme_override_styles/hover = ExtResource("3_jmdev")
+theme_override_styles/focus = ExtResource("3_jmdev")
+
+[node name="Label" type="Label" parent="ButtonRes" unique_id=544166443]
+layout_mode = 0
+offset_left = 1.3203106
+offset_top = 1.9990735
+offset_right = 68.32031
+offset_bottom = 37.999073
+scale = Vector2(0.1097833, 0.1487043)
+theme_override_fonts/font = ExtResource("1_11y2r")
+text = "RESULTS"
+
+[connection signal="pressed" from="ButtonStart" to="." method="_on_button_start_pressed"]
+[connection signal="pressed" from="ButtonExit" to="." method="_on_button_exit_pressed"]
+[connection signal="pressed" from="ButtonRes" to="." method="_on_button_res_pressed"]

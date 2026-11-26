@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://dn8mxighwmjlo"]
+
+[ext_resource type="Script" uid="uid://drilasbsdts0j" path="res://scripts/Results.gd" id="1_4ij2v"]
+[ext_resource type="FontFile" uid="uid://cctis74qaf21d" path="res://assets/ASSET_PACK_05/font.ttf" id="2_p5b7d"]
+[ext_resource type="StyleBox" uid="uid://c8cnvuwncowx5" path="res://Styles/new_style_box_texture.tres" id="3_bjvqw"]
+[ext_resource type="StyleBox" uid="uid://vyrxoqumx5sr" path="res://Styles/new_style_box_texture2.tres" id="4_aibgw"]
+
+[node name="Result" type="Control" unique_id=1260047470]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4ij2v")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1428367179]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.40784314, 0.49411765, 0.61960787, 1)
+
+[node name="Label" type="Label" parent="." unique_id=570290312]
+layout_mode = 0
+offset_left = 172.0
+offset_top = -6.000001
+offset_right = 227.0
+offset_bottom = 30.0
+scale = Vector2(2.3396766, 1.9455405)
+theme_override_fonts/font = ExtResource("2_p5b7d")
+text = "Results:"
+
+[node name="ButtonBack" type="Button" parent="." unique_id=2094932707]
+layout_mode = 0
+offset_left = 16.999998
+offset_top = 7.9999995
+offset_right = 24.999998
+offset_bottom = 16.0
+scale = Vector2(7.562921, 6.2506814)
+theme_override_styles/normal = ExtResource("3_bjvqw")
+theme_override_styles/pressed = ExtResource("4_aibgw")
+theme_override_styles/hover = ExtResource("4_aibgw")
+theme_override_styles/focus = ExtResource("4_aibgw")
+
+[node name="Label" type="Label" parent="ButtonBack" unique_id=356977078]
+layout_mode = 0
+offset_left = 0.9255685
+offset_top = 0.3199652
+offset_right = 40.925568
+offset_bottom = 36.319965
+scale = Vector2(0.18031348, 0.21321876)
+theme_override_fonts/font = ExtResource("2_p5b7d")
+text = "Back"
+
+[node name="RichTextLabel" type="Label" parent="." unique_id=1704389116]
+custom_minimum_size = Vector2(8.705, 0)
+layout_mode = 0
+offset_left = 43.000015
+offset_top = 122.0
+offset_right = 83.000015
+offset_bottom = 162.0
+scale = Vector2(1.2406024, 1.1987929)
+text = "ffff"
+
+[connection signal="pressed" from="ButtonBack" to="." method="_on_button_back_pressed"]

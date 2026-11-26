@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://dtqf7ijcdiyq4"]
+
+[ext_resource type="Texture2D" uid="uid://breif3h5hnfb0" path="res://assets/ASSET_PACK_05/button.png" id="1_g3ve3"]
+[ext_resource type="Texture2D" uid="uid://drrn3u7pjmb3l" path="res://assets/ASSET_PACK_05/frame.png" id="2_cf3ad"]
+[ext_resource type="Texture2D" uid="uid://w52pvv2qt0uv" path="res://assets/ASSET_PACK_05/wires/wires_1.png" id="2_rwbfc"]
+[ext_resource type="FontFile" uid="uid://cctis74qaf21d" path="res://assets/ASSET_PACK_05/font.ttf" id="3_cf3ad"]
+[ext_resource type="Texture2D" uid="uid://c162arvw0uju4" path="res://assets/ASSET_PACK_05/wires/wires_2.png" id="3_uqquc"]
+[ext_resource type="Texture2D" uid="uid://co8b6r2dgc5tk" path="res://assets/ASSET_PACK_05/wires/wires_3.png" id="6_p1rf7"]
+[ext_resource type="Texture2D" uid="uid://cwpvocwchu3u0" path="res://assets/ASSET_PACK_05/wires/wires_5.png" id="7_bxvqe"]
+[ext_resource type="Texture2D" uid="uid://gbkq8r5xjr7o" path="res://assets/ASSET_PACK_05/wires/wires_4.png" id="8_bxvqe"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bxvqe"]
+atlas = ExtResource("1_g3ve3")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c5ksq"]
+texture = SubResource("AtlasTexture_bxvqe")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3l5bq"]
+atlas = ExtResource("1_g3ve3")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oy14b"]
+texture = SubResource("AtlasTexture_3l5bq")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ba2r"]
+atlas = ExtResource("1_g3ve3")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lrt6s"]
+texture = SubResource("AtlasTexture_7ba2r")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c54gd"]
+atlas = ExtResource("1_g3ve3")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kp8sw"]
+texture = SubResource("AtlasTexture_c54gd")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_spadc"]
+atlas = ExtResource("2_rwbfc")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oy14b"]
+atlas = ExtResource("3_uqquc")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sclix"]
+atlas = ExtResource("1_g3ve3")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_veotw"]
+texture = SubResource("AtlasTexture_sclix")
+region_rect = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdqg2"]
+atlas = ExtResource("1_g3ve3")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_le68i"]
+texture = SubResource("AtlasTexture_vdqg2")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vajl0"]
+atlas = ExtResource("1_g3ve3")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5rx5s"]
+texture = SubResource("AtlasTexture_vajl0")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jb4at"]
+atlas = ExtResource("1_g3ve3")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ahen"]
+texture = SubResource("AtlasTexture_jb4at")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c5ksq"]
+atlas = ExtResource("2_cf3ad")
+region = Rect2(33, 132, 94, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_le68i"]
+atlas = ExtResource("6_p1rf7")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kp8sw"]
+atlas = ExtResource("7_bxvqe")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lrt6s"]
+atlas = ExtResource("8_bxvqe")
+
+[node name="Ui" type="Node2D" unique_id=178489626]
+scale = Vector2(13.706446, 6.74774)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=852454717]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=457701257]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(13.260117, 6.952845)
+mouse_filter = 2
+color = Color(0.40784314, 0.49411765, 0.61960787, 1)
+
+[node name="ButtonPause" type="Button" parent="CanvasLayer" unique_id=1935123152]
+offset_left = 14.0
+offset_top = 209.00002
+offset_right = 22.0
+offset_bottom = 217.00003
+scale = Vector2(6.023483, 5.7376504)
+theme_override_styles/normal = SubResource("StyleBoxTexture_c5ksq")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_oy14b")
+theme_override_styles/hover = SubResource("StyleBoxTexture_lrt6s")
+theme_override_styles/focus = SubResource("StyleBoxTexture_kp8sw")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1857750278]
+offset_left = 465.00003
+offset_top = 242.00002
+offset_right = 505.00003
+offset_bottom = 282.0
+scale = Vector2(0.7627423, 0.7627423)
+texture = SubResource("AtlasTexture_spadc")
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer" unique_id=1424119683]
+offset_left = 25.000002
+offset_top = -5.0000005
+offset_right = 65.0
+offset_bottom = 35.0
+scale = Vector2(0.58511746, 0.58511746)
+texture = SubResource("AtlasTexture_oy14b")
+
+[node name="scrambleButton" type="Button" parent="CanvasLayer" unique_id=795020121]
+offset_left = 329.00003
+offset_top = 199.0
+offset_right = 434.00003
+offset_bottom = 231.0
+scale = Vector2(1.6559201, 1.7938727)
+theme_override_fonts/font = ExtResource("3_cf3ad")
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxTexture_veotw")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_le68i")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5rx5s")
+theme_override_styles/focus = SubResource("StyleBoxTexture_1ahen")
+text = "Перемешать"
+
+[node name="Time" type="TextureRect" parent="CanvasLayer" unique_id=1021211902]
+offset_left = 18.000008
+offset_top = 10.000006
+offset_right = 112.00001
+offset_bottom = 34.000008
+scale = Vector2(2.0313392, 2.1146407)
+texture = SubResource("AtlasTexture_c5ksq")
+
+[node name="LabelTime" type="Timer" parent="CanvasLayer/Time" unique_id=919257266]
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer" unique_id=684347426]
+offset_top = 63.0
+offset_right = 40.0
+offset_bottom = 127.0
+scale = Vector2(1.675539, 1.675539)
+texture = SubResource("AtlasTexture_le68i")
+
+[node name="TextureRect4" type="TextureRect" parent="CanvasLayer" unique_id=1706921439]
+offset_left = 367.0
+offset_top = -3.9999998
+offset_right = 407.0
+offset_bottom = 60.0
+rotation = 1.5738813
+scale = Vector2(1.6939995, 1.6939995)
+texture = SubResource("AtlasTexture_kp8sw")
+
+[node name="TextureRect5" type="TextureRect" parent="CanvasLayer" unique_id=1446513445]
+offset_left = 236.0
+offset_top = 270.99997
+offset_right = 276.0
+offset_bottom = 334.99997
+rotation = -1.5625147
+scale = Vector2(1.7139735, 1.7139735)
+texture = SubResource("AtlasTexture_lrt6s")
+
+[connection signal="pressed" from="CanvasLayer/scrambleButton" to="." method="_on_scramble_button_pressed"]
